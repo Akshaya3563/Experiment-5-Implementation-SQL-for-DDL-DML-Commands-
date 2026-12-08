@@ -163,20 +163,23 @@ FROM PATIENT;
 ## Output
 
 ### Database : COLLEGE
+~~~
 
 <img width="528" height="188" alt="image" src="https://github.com/user-attachments/assets/d6ff8b70-bf82-47bd-9362-64d3a4237f96" />
-
-
+~~~
+~~~
 <img width="583" height="250" alt="image" src="https://github.com/user-attachments/assets/471f36c3-9929-4382-9998-35989ff6c4cd" />
-
-
+~~~
+~~~
 ### Database : HOSPITAL
-
+~~~
 <img width="629" height="206" alt="image" src="https://github.com/user-attachments/assets/a0aeccec-9ab2-49b4-9034-33d99c3634ce" />
-
+~~~
+~~~
 
 <img width="640" height="141" alt="image" src="https://github.com/user-attachments/assets/138912d2-62f6-44d0-a627-c74c5c45f265" />
-
+~~~
+~~~
 
 <img width="596" height="116" alt="image" src="https://github.com/user-attachments/assets/57b19c3a-1c29-42cd-9e68-ddfc195ccc12" />
 
